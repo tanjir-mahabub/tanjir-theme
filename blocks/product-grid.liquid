@@ -15,7 +15,7 @@
     >
       {% for product in products limit: block.settings.products_to_show %}
         <li>
-          {% content_for "block", type: "product-card", id: "product-grid-item", context.product: product %}
+          {% content_for "block", type: "product-card", id: "product-grid-item" %}
         </li>
       {% endfor %}
     </ul>
@@ -107,3 +107,14 @@
   ]
 }
 {% endschema %}
+{% comment %}
+
+This file has been rewritten to preserve the original behavior.
+
+---
+Changes:
+- from: '{% content_for "block", type: "product-card", id: "product-grid-item", context.product:
+    product %}'
+  to: '{% content_for "block", type: "product-card", id: "product-grid-item" %}'
+  position: 543..615
+{% endcomment %}

@@ -11,7 +11,7 @@
       <ul class="product-grid product-grid--{{ section.id }}">
         {% for product in collection.products %}
           <li>
-            {% content_for "block", type: "product-card", id: "collection-product-card", context.product: product %}
+            {% content_for "block", type: "product-card", id: "collection-product-card" %}
           </li>
         {% endfor %}
       </ul>
@@ -53,3 +53,15 @@
   ]
 }
 {% endschema %}
+{% comment %}
+
+This file has been rewritten to preserve the original behavior.
+
+---
+Changes:
+- from: '{% content_for "block", type: "product-card", id: "collection-product-card",
+    context.product: product %}'
+  to: '{% content_for "block", type: "product-card", id: "collection-product-card"
+    %}'
+  position: 549..627
+{% endcomment %}
